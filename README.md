@@ -48,6 +48,4 @@ Cada módulo incluye:
 5. Evidencias mediante capturas de pantalla.
 6. Conclusiones.
 
-## Estado del proyecto
-
 
