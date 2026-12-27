@@ -1,4 +1,4 @@
-Laboratorio de Mantenimiento y Diagnóstico de Windows
+## Laboratorio de Mantenimiento y Diagnóstico de Windows
 ## Descripción
 
 Proyecto personal orientado al aprendizaje y documentación de procedimientos básicos de soporte técnico TI mediante herramientas nativas de Windows 11.
