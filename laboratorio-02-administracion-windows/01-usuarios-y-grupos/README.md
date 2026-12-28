@@ -22,7 +22,7 @@ Preparación de un equipo de trabajo para dos empleados de una empresa:
 ```powershell
 Get-LocalUser
 
-Get-LocalGroupMember -Group "Users"
+Get-LocalGroupMember -Group "Usuarios"
 ```
 
 ## Resultado
